@@ -419,34 +419,34 @@ packages:
     dependency: transitive
     description:
       name: serverpod_auth_client
-      sha256: e3d0f4043e5acf27c1f53260f68f6978cdc1166e84969e118854b36e70581e78
+      sha256: "21fff4e57d05499c32dcdf4bc997b4ed2a0b4f97f8d1f92c8ed8f133814126be"
       url: "https://pub.dev"
     source: hosted
-    version: "3.1.1"
+    version: "3.4.11"
   serverpod_client:
     dependency: transitive
     description:
       name: serverpod_client
-      sha256: "236c019b3a6b157e369b776d0552a016946d2c8abdd480fa1bc7a1dd4ec34daa"
+      sha256: d79108bd64df3efea7cae0c6b9473049f308c40236039c0dd7397539062e5191
       url: "https://pub.dev"
     source: hosted
-    version: "3.1.1"
+    version: "3.4.11"
   serverpod_flutter:
     dependency: "direct main"
     description:
       name: serverpod_flutter
-      sha256: "161699c49191480abd12b4b4f964b0495f5499e497e77797a4f4693910490a88"
+      sha256: e6235cfb9706235ed9940350b8a9c6e4e3ae3a31484f2cdad5cd80b9605732d4
       url: "https://pub.dev"
     source: hosted
-    version: "3.1.1"
+    version: "3.4.11"
   serverpod_serialization:
     dependency: transitive
     description:
       name: serverpod_serialization
-      sha256: b1d17f55c5b0c7b44bf3dbc1c9525307560a6a5333c0947b45dedcea3e7fe822
+      sha256: e159f298e9b980bfea720fbb91d66d5ad00ff6510f2fcd851932e9942ca0673d
       url: "https://pub.dev"
     source: hosted
-    version: "3.1.1"
+    version: "3.4.11"
   sky_engine:
     dependency: transitive
     description: flutter
